@@ -1,0 +1,6 @@
+.env
+__pycache__/
+.venv/
+similarity.pkl
+posters.csv
+.idea/
