@@ -1,6 +1,6 @@
-# 🎬 Movie Recommender System
+# 🎬 CineMatch - Movie Recommender System
 
-A content-based movie recommendation system built using Python, Machine Learning, and Streamlit.
+CineMatch is a content-based movie recommendation system that suggests similar movies using machine learning and cosine similarity.
 
 ## Features
 
